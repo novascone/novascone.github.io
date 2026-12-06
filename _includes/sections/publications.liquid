@@ -1,5 +1,13 @@
-{% comment %} Publications section: shared by the home page and /publications/. {% endcomment %}
+{% comment %}
+  Publications section: shared by the home page and /publications/.
+  Manuscripts still being written are `@unpublished` entries in papers.bib, listed
+  first under "In preparation". Once one is out, change it to `@article` (or
+  similar) and give it a year; it then moves to the list grouped by year.
+{% endcomment %}
 {% include bib_search.liquid %}
 <div class="publications">
-  {% bibliography %}
+  <h2 class="bibliography">In preparation</h2>
+  <p>These manuscripts are works in progress and have not been published yet. Authors are listed alphabetically.</p>
+  {% bibliography --group_by none --query @unpublished %}
+  {% bibliography --query @article,@inproceedings,@incollection,@book,@phdthesis,@mastersthesis,@misc %}
 </div>
