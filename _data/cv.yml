@@ -1,10 +1,10 @@
 cv:
   name: Warren R. Novascone
-  label: Your title or role
+  label: Undergraduate Researcher
   email: warren.novascone@usu.edu
   location: Logan, Utah
   image: ""
-  summary: A one- or two-sentence summary of who you are and what you work on.
+  summary: "Gravitation and scientific computing: physics-informed machine learning for black hole quasinormal modes, HPC, and AI for science."
 
   social_networks:
     - network: GitHub
@@ -15,77 +15,93 @@ cv:
     region: Utah
     countryCode: US
 
-  # Each section below holds one placeholder entry showing the available fields.
-  # Replace it with your own entries, add more, or delete sections you don't need.
+  # Experience always renders first on the site; the rest follow the order here.
+  # Section names matter: the al_folio_cv plugin gives Education, Honors and Awards,
+  # Publications and Skills their own layouts. Any other name (Presentations, ...)
+  # must be a list of `bullet:` entries, or it renders empty.
   sections:
     Education:
       - institution: Utah State University
         location: Logan, Utah
         url: https://www.usu.edu/
         area: Computer Science
-        studyType: Bachelor's
+        studyType: B.S.
         start_date: 2017
         end_date: 2021
 
+    Physics Coursework:
+      - bullet: "Quantum Mechanics I, Electrodynamics I (Fall 2026)"
+      - bullet: "Quantum Mechanics II, General Relativity (Spring 2027)"
+
+    Honors and Awards:
+      - title: Best Oral Presentation
+        date: 2026-10
+        awarder: American Physical Society (APS) Four Corners Section Meeting
+        summary: "“PINN Convergence on HPC for Black Hole Ringdown.” New Mexico Tech, Socorro, NM, October 2026."
+
     Experience:
-      - company: Organization Name
-        position: Position Title
-        location: City, State
-        start_date: 2024
-        end_date: 2025
-        summary: One sentence about the role.
+      - company: Quantum and Gravitational Interactions (QGInt), Utah State University
+        position: Undergraduate Researcher
+        location: Logan, Utah
+        start_date: 2026-04
+        end_date: present
+        summary: "Advisor: Maria J. Rodriguez"
         highlights:
-          - Highlight or achievement.
+          - Developing a physics-informed neural network architecture for extracting black hole quasinormal modes, validated with Leaver’s continued-fraction method.
+          - Characterizing how training loss relates to eigenvalue (ω) precision, including the precision floor, using training runs on the *kingspeak* cluster at Utah’s Center for High Performance Computing (CHPC).
+          - Applying AI-for-science methods to black hole physics problems.
 
-    Volunteer:
-      - company: Organization Name
-        position: Role
-        location: City, State
-        start_date: 2024-01-01
-        end_date: 2024-12-31
-        summary: One sentence about the work.
+      - company: Utah State University
+        position: "Developer, TREE: 3D Scientific Visualization"
+        location: Logan, Utah
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - Building a Blender-based visualization tool with a C++/OpenMP RK4 streamline integrator exposed to Python via pybind11.
+          - Implementing trilinear interpolation on structured grids for wind-field (NAVGEM) streamlines.
 
-    Awards:
-      - title: Award Name
-        date: 2024-01-01
-        awarder: Awarding Organization
-        summary: What the award recognized.
+      - company: Department of Physics, Utah State University
+        position: Undergraduate Teaching Assistant
+        location: Logan, Utah
+        start_date: 2025-08
+        end_date: present
+        highlights:
+          - Physics for the Life Sciences I & II.
 
+    # Authors are listed alphabetically. The site shows `summary`, not `authors`.
     Publications:
-      - title: Title of the Paper
+      - title: Neural Networks for Schwarzschild Quasinormal Modes
         authors:
-          - Warren R. Novascone
-        publisher: Journal or Venue
-        releaseDate: 2024-01-01
-        url: https://example.com
-        summary: One sentence about the paper.
+          - W. R. Novascone
+          - M. Pena
+          - M. Pontius
+          - P. Protopapas
+          - M. J. Rodriguez
+          - L. F. Temoche
+          - K. Woodward
+        summary: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward (alphabetical). In preparation."
+      - title: "TREE: An Open-source Blender Environment for Data Visualization"
+        authors:
+          - J. Aguilar
+          - W. R. Novascone
+        summary: "J. Aguilar, **W. R. Novascone** (alphabetical). In preparation for the *Journal of Open Source Software*."
+
+    Presentations:
+      - bullet: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward (alphabetical), “PINN Convergence on HPC for Black Hole Ringdown,” *APS Four Corners Section Meeting*, New Mexico Tech, Socorro, NM, October 2026."
+      - bullet: "J. Aguilar, **W. R. Novascone** (alphabetical), “An Open-source Blender Environment for Atmospheric Data Visualization,” *American Geophysical Union (AGU) Annual Meeting 2026*, San Francisco, CA, December 2026."
+
+    Grants and Computing Allocations:
+      - bullet: "National AI Research Resource (NAIRR) Pilot Start-Up: 2,000 node-hours on the Texas Advanced Computing Center’s Vista system. Contributed to proposal writing; awarded to PI M. J. Rodriguez, November 2026."
+      - bullet: "Anthropic AI for Science Program: $20,000 in API credits. Contributed to proposal writing; awarded to PI M. J. Rodriguez, November 2026."
 
     Skills:
-      - name: Skill Area
-        level: Level
-        keywords: "Keyword, Keyword, Keyword"
-
-    Languages:
-      - name: Language
-        summary: "Proficiency"
-
-    Interests:
-      - name: Interest Area
-        keywords: "Keyword, Keyword, Keyword"
-
-    Certificates:
-      - name: Certificate Name
-        date: 2024-01-01
-        issuer: Issuing Organization
-
-    Projects:
-      - name: Project Name
-        summary: One sentence about the project.
-        highlights:
-          - Highlight or result.
-        start_date: 2024-01-01
-        end_date: 2024-12-31
-
-    References:
-      - name: Reference Name
-        reference: Available on request.
+      - name: Languages
+        keywords: "Python, C++"
+      - name: HPC
+        keywords: "OpenMP, MPI, SLURM, cluster workflows (CHPC)"
+      - name: Scientific
+        keywords: "Physics-informed neural networks, pybind11"
+      - name: Visualization
+        keywords: "Blender Python API"
+      - name: Tools
+        keywords: "Git, Linux, conda"
