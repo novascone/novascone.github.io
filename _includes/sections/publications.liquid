@@ -7,7 +7,7 @@
 {% include bib_search.liquid %}
 <div class="publications">
   <h2 class="bibliography">In preparation</h2>
-  <p>These manuscripts are works in progress and have not been published yet. Authors are listed alphabetically.</p>
+  <p>These manuscripts are works in progress and have not been published yet.</p>
   {% bibliography --group_by none --query @unpublished %}
   {% bibliography --query @article,@inproceedings,@incollection,@book,@phdthesis,@mastersthesis,@misc %}
 </div>

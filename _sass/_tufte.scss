@@ -951,6 +951,32 @@ input[type="text"],
   mix-blend-mode: multiply;
 }
 
+// Repositories page: stack the cards in the text column at one width, so their
+// edges line up with the headings and rules. (The theme spreads them across the
+// full page, each at its own width.)
+.repositories {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  width: $text-column;
+
+  .repo {
+    padding: 0 !important;
+    width: 100%;
+    max-width: none;
+  }
+
+  .repo a,
+  .repo img {
+    width: 100%;
+    margin: 0;
+  }
+
+  .repo img {
+    height: auto;
+  }
+}
+
 // Repositories page: organization login set as small metadata.
 .github-orgs .mono {
   font-size: 0.75rem;
@@ -1349,7 +1375,10 @@ $text-left: calc(50% - #{$article-width} * 0.275);
   .post article > .clearfix > hr,
   .post article > .clearfix > pre,
   .post article > .clearfix > div.highlighter-rouge,
-  .publications {
+  .publications,
+  .repositories,
+  .book-section > hr,
+  .book-section > ul {
     width: 100%;
   }
 

@@ -68,7 +68,7 @@ cv:
         highlights:
           - Physics for the Life Sciences I & II.
 
-    # Authors are listed alphabetically. The site shows `summary`, not `authors`.
+    # The site shows `summary`, not `authors`.
     Publications:
       - title: Neural Networks for Schwarzschild Quasinormal Modes
         authors:
@@ -79,16 +79,16 @@ cv:
           - M. J. Rodriguez
           - L. F. Temoche
           - K. Woodward
-        summary: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward (alphabetical). In preparation."
+        summary: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward. In preparation."
       - title: "TREE: An Open-source Blender Environment for Data Visualization"
         authors:
           - J. Aguilar
           - W. R. Novascone
-        summary: "J. Aguilar, **W. R. Novascone** (alphabetical). In preparation for the *Journal of Open Source Software*."
+        summary: "J. Aguilar, **W. R. Novascone**. In preparation for the *Journal of Open Source Software*."
 
     Presentations:
-      - bullet: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward (alphabetical), “PINN Convergence on HPC for Black Hole Ringdown,” *APS Four Corners Section Meeting*, New Mexico Tech, Socorro, NM, October 2026."
-      - bullet: "J. Aguilar, **W. R. Novascone** (alphabetical), “An Open-source Blender Environment for Atmospheric Data Visualization,” *American Geophysical Union (AGU) Annual Meeting 2026*, San Francisco, CA, December 2026."
+      - bullet: "**W. R. Novascone**, M. Pena, M. Pontius, P. Protopapas, M. J. Rodriguez, L. F. Temoche, K. Woodward, “PINN Convergence on HPC for Black Hole Ringdown,” *APS Four Corners Section Meeting*, New Mexico Tech, Socorro, NM, October 2026."
+      - bullet: "J. Aguilar, **W. R. Novascone**, “An Open-source Blender Environment for Atmospheric Data Visualization,” *American Geophysical Union (AGU) Annual Meeting 2026*, San Francisco, CA, December 2026."
 
     Grants and Computing Allocations:
       - bullet: "National AI Research Resource (NAIRR) Pilot Start-Up: 2,000 node-hours on the Texas Advanced Computing Center’s Vista system. Contributed to proposal writing; awarded to PI M. J. Rodriguez, November 2026."
